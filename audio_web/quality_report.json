@@ -1,10 +1,13 @@
 {
-  "version": "20260907",
+  "version": "20260908",
   "files": 468,
-  "format": "64 kbps mono MP3, 24000 Hz",
+  "voice": "ko-KR-InJoonNeural",
+  "rate": "-5%",
   "decoded_clipped_samples": 0,
-  "maximum_decoded_peak": 0.9375308156013489,
-  "maximum_wav_peak": 0.95,
-  "total_bytes": 120254832,
-  "validation": "Every MP3 decoded successfully; finite non-silent waveform; decoded peak at most 0.98; duration within 0.15 seconds of source WAV. Pronunciation and listening quality not assessed."
+  "maximum_decoded_peak": 0.7094759941101074,
+  "asr_screened_files": 468,
+  "median_character_mismatch_ratio": 0.0081,
+  "transcript_review_candidates": 0,
+  "pending_transcript_reviews": 0,
+  "validation": "All MP3s decode to finite non-silent waveforms. Every matching WAV was transcribed locally and compared with the narration. ASR mismatches include numbers, technical terms and spelling differences; these metrics do not guarantee flawless pronunciation."
 }

@@ -19,10 +19,10 @@
    - 사고보도·공공기관·안전교육 영상 72종을 과정별로 연결
 
 3. **🎙️ 과정·챕터별 강사 음성 해설**
-   - 36개 과정의 13개 챕터에 강사의 참고 녹음으로 AI 합성한 음성 468개를 일대일 연결
+   - 36개 과정의 13개 챕터에 명료한 한국어 기본 AI 음성 468개를 일대일 연결
    - 각 챕터를 열면 해당 음성만 불러오며 재생은 교육생이 직접 시작
    - 원본 WAV는 로컬에 보존하고 GitHub Pages에는 용량을 91% 이상 줄인 MP3만 게시
-   - 2026-09-07 음성 재생성: 과도한 증폭으로 파형이 잘리던 처리를 수정하고, MP3 변환 후에도 피크와 재생 길이를 검사
+   - 2026-09-08 음성 교체: 복제 목소리의 반복음·발음 오류를 줄이기 위해 한국어 기본 목소리(InJoon)로 전환하고, 파형 검사와 전체 대본 대조를 수행
 
 4. **📝 3대 학습 기둥 (Pillars)**
    - **기둥 1 (사고분석 & 소방실무)**: 실제 사례 기반 원인 분석 및 현장 재발방지대책
@@ -71,5 +71,5 @@
 - **Frontend**: React 18, Babel Standalone, Lucide Icons, Canvas Confetti
 - **Styling**: Tailwind CSS, Modern Glassmorphism CSS Design System
 - **Video Integration**: YouTube IFrame Player API with Per-video Playback Tracking
-- **Audio Integration**: Chapter-based HTML5 Audio (64kbps mono MP3)
+- **Audio Integration**: Chapter-based HTML5 Audio (24kHz mono MP3, Korean stock voice)
 - **Deployment**: Standalone Single HTML / GitHub Pages Compatible
