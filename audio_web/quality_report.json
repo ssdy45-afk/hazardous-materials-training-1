@@ -1,0 +1,10 @@
+{
+  "version": "20260907",
+  "files": 468,
+  "format": "64 kbps mono MP3, 24000 Hz",
+  "decoded_clipped_samples": 0,
+  "maximum_decoded_peak": 0.9375308156013489,
+  "maximum_wav_peak": 0.95,
+  "total_bytes": 120254832,
+  "validation": "Every MP3 decoded successfully; finite non-silent waveform; decoded peak at most 0.98; duration within 0.15 seconds of source WAV. Pronunciation and listening quality not assessed."
+}

@@ -1569,7 +1569,7 @@ a { color: inherit; text-decoration: none; }
       const [loadError, setLoadError] = useState(false);
       const [autoPlayBlocked, setAutoPlayBlocked] = useState(false);
       const audioRef = useRef(null);
-      const audioSrc = `audio_web/course_${courseId}_step_${step}.mp3`;
+      const audioSrc = `audio_web/course_${courseId}_step_${step}.mp3?v=20260907`;
 
       useEffect(() => {
         setLoadError(false);
