@@ -1,13 +1,22 @@
 {
-  "version": "20260908",
+  "version": "20260921",
   "files": 468,
   "voice": "ko-KR-InJoonNeural",
   "rate": "-5%",
+  "regenerated_files": 139,
+  "unchanged_files_verified_by_hash": 329,
   "decoded_clipped_samples": 0,
   "maximum_decoded_peak": 0.7094759941101074,
-  "asr_screened_files": 468,
-  "median_character_mismatch_ratio": 0.0081,
-  "transcript_review_candidates": 0,
-  "pending_transcript_reviews": 0,
-  "validation": "All MP3s decode to finite non-silent waveforms. Every matching WAV was transcribed locally and compared with the narration. ASR mismatches include numbers, technical terms and spelling differences; these metrics do not guarantee flawless pronunciation."
+  "asr_screened_changed_files": 139,
+  "changed_files_median_character_mismatch_ratio": 0.0124,
+  "changed_files_maximum_raw_character_mismatch_ratio": 0.1633,
+  "reviewed_asr_candidates": [
+    {
+      "file": "course_13_step_10.wav",
+      "raw_mismatch_ratio": 0.1633,
+      "finding": "Transcript reviewed: Korean-spelled numbers/units rendered as digits/Latin units; the 100/200 + 600/1000 = 1.1 example is retained. Minor ASR spelling differences remain."
+    }
+  ],
+  "unresolved_asr_candidates": 0,
+  "validation": "139 changed files decoded, checked for finite non-silent waveforms and clipping, and matched to current scripts by ASR. One missing-content file was regenerated and rechecked. 329 unchanged MP3 hashes match the previously validated 2026-09-08 release. ASR is not a guarantee of flawless pronunciation; no full human listening audit is claimed."
 }
