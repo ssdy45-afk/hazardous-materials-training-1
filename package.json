@@ -1,0 +1,22 @@
+{
+  "name": "hazardous-materials-training-portal",
+  "version": "2.0.0",
+  "private": true,
+  "description": "위험물 안전관리 교육 포털 (정규 36과정 + 일일 근무자 상시 안전교육 단일 소스 빌드)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:web": "vite build",
+    "build": "node scripts/build-portal.mjs",
+    "test": "node tests/verify_curriculum.cjs",
+    "healthcheck:youtube": "node scripts/check-youtube-links.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  }
+}

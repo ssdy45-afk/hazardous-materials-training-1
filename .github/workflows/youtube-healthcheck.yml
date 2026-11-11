@@ -1,0 +1,21 @@
+name: Weekly YouTube Video Healthcheck
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+jobs:
+  youtube-healthcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check all course & daily-worker YouTube oEmbed endpoints
+        run: npm run healthcheck:youtube

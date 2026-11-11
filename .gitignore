@@ -1,0 +1,17 @@
+# Local raw audio & admin-only review build (never upload to public repo)
+audio_output/
+위험물_실무교육_포털.html
+index 관리자.html
+
+# Node / Build intermediates
+node_modules/
+dist/
+.pnpm-store/
+tmp/
+hazardous-materials-practical-training/
+
+# Internal company reference documents (keep local only)
+*.pdf
+*.pptx
+*.hwpx
+*.csv
