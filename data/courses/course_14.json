@@ -100,6 +100,10 @@
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
+      ],
+      "fallbackYoutubeIds": [
+        "PUxRowwrWnQ",
+        "r2KpiLflwIc"
       ]
     },
     "lecture": {
@@ -114,6 +118,10 @@
         "지정수량 20배/40배 이하 판매취급소 배합실 내화구조 유지",
         "배합실 내 강제 배출 환기설비 가동 및 나화 사용 엄금",
         "용기 밀봉 상태 확인 및 GHS 경고표지 부착"
+      ],
+      "fallbackYoutubeIds": [
+        "4ivvnKpVnlA",
+        "pbjGXrUb7ak"
       ]
     }
   },

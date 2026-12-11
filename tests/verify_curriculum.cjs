@@ -29,6 +29,8 @@ for (const c of catalog.courses) {
   assert.deepEqual(detail.basicTopics, data.basicTopicsByCourse[String(c.id)]);
   assert.deepEqual(detail.trainingUnits, data.trainingUnitsByCourse[String(c.id)]);
   assert.deepEqual(detail.questionBank, data.questionBankAll[String(c.id)]);
+  assert.ok(detail.dualVideo?.accident?.fallbackYoutubeIds?.length >= 1, `Course ${c.id} missing accident fallbacks`);
+  assert.ok(detail.dualVideo?.lecture?.fallbackYoutubeIds?.length >= 1, `Course ${c.id} missing lecture fallbacks`);
 }
 
 // 3. Psychometric, prose (~다.), distractor uniqueness, and scenario checks across 36 courses (1,080 Qs)
@@ -104,6 +106,12 @@ assert.equal(records.length, 39);
 assert.ok(records.every(q => q.options[q.answer].includes('완료 확인')));
 assert.equal(dailyWorker.questionBank.length, 20);
 assert.equal(dailyWorker.safetyPledge.length, 8);
+assert.ok(dailyWorker.videos.accident.fallbackYoutubeIds.length >= 1);
+assert.ok(dailyWorker.videos.lecture.fallbackYoutubeIds.length >= 1);
+const c16Acc = data.dualVideosByCourse['16'].accident.youtubeId;
+const c16Lec = data.dualVideosByCourse['16'].lecture.youtubeId;
+assert.notEqual(c16Acc, 'VNQDOdc9RY4', 'Course 16 old personal video must be replaced');
+assert.notEqual(c16Lec, 'WmThWsRNu2w', 'Course 16 mismatched video must be replaced');
 
 // 5. Audio revision & SHA-256 verification
 const audioManifest = JSON.parse(fs.readFileSync(path.join(root, 'audio_web/narration_revision_20260921.json'), 'utf8'));

@@ -3,11 +3,17 @@ import ReactDOM from "react-dom";
 import { IS_LOCAL_FILE, IS_ADMIN_REVIEW } from "../config/buildMode.js";
 import { Icon } from "./Icon.jsx";
 import { TrackedYouTubePlayer, SequentialVideoPlaceholder } from "./TrackedYouTubePlayer.jsx";
+import { VideoRecoveryPanel } from "./VideoRecoveryPanel.jsx";
 import { ChapterAudioPlayer } from "./ChapterAudioPlayer.jsx";
 import { CertificateModal } from "./CertificateModal.jsx";
 import { createRandomQuiz } from "../utils/quiz.js";
 import { parseDurationSeconds } from "../utils/schedule.js";
-import { loadCourseSession, saveCourseSession } from "../utils/storage.js";
+import {
+  isVideoSlotCompleted,
+  loadCourseSession,
+  saveCourseSession,
+  saveVideoRecoveryRecord
+} from "../utils/storage.js";
 
 const STEP_TITLES = [
   "01. 학습 목표",
@@ -67,28 +73,9 @@ export function CourseView({ course, detail, completionRecord, yearMonth, onBack
     [dualVideo]
   );
 
-  const readSavedVideoDone = useCallback((kind, videoObj, fallbackSec) => {
-    if (!videoObj) return false;
-    try {
-      const key = `hazmat_video_progress_v2_${course.id}_${kind}_${videoObj.youtubeId}`;
-      const saved = JSON.parse(localStorage.getItem(key) || "null");
-      if (saved && saved.version === 2 && saved.videoId === videoObj.youtubeId) {
-        const dur = Math.max(1, Math.floor(saved.duration || fallbackSec));
-        const req = Math.max(1, Math.ceil(dur * 0.9));
-        const watchedCount = Array.isArray(saved.watchedSeconds)
-          ? saved.watchedSeconds.filter(s => s >= 0 && s < dur).length
-          : 0;
-        return watchedCount >= req;
-      }
-    } catch {
-      // ignore
-    }
-    return false;
-  }, [course.id]);
-
   const [videoProgress, setVideoProgress] = useState(() => {
-    const accDone = readSavedVideoDone("accident", dualVideo?.accident, accSec);
-    const lecDone = readSavedVideoDone("lecture", dualVideo?.lecture, lecSec);
+    const accDone = isVideoSlotCompleted(course.id, "accident", dualVideo?.accident, accSec);
+    const lecDone = isVideoSlotCompleted(course.id, "lecture", dualVideo?.lecture, lecSec);
     const accReq = Math.ceil(accSec * 0.9);
     const lecReq = Math.ceil(lecSec * 0.9);
     return {
@@ -98,7 +85,8 @@ export function CourseView({ course, detail, completionRecord, yearMonth, onBack
         duration: accSec,
         percent: accDone ? 100 : 0,
         completed: accDone,
-        error: ""
+        error: "",
+        recoveryEligible: false
       },
       lecture: {
         watched: lecDone ? lecReq : 0,
@@ -106,14 +94,40 @@ export function CourseView({ course, detail, completionRecord, yearMonth, onBack
         duration: lecSec,
         percent: lecDone ? 100 : 0,
         completed: lecDone,
-        error: ""
+        error: "",
+        recoveryEligible: false
       }
     };
   });
 
   const updateVideoProgress = useCallback((kind, next) => {
-    setVideoProgress(prev => ({ ...prev, [kind]: next }));
+    setVideoProgress(prev => ({
+      ...prev,
+      [kind]: prev[kind]?.completed ? prev[kind] : next
+    }));
   }, []);
+
+  const handleVideoRecover = useCallback(
+    (kind, videoObj, reason) => {
+      saveVideoRecoveryRecord(course.id, kind, videoObj, reason);
+      setVideoProgress(prev => {
+        const cur = prev[kind] || { required: 1, duration: 60 };
+        return {
+          ...prev,
+          [kind]: {
+            ...cur,
+            watched: cur.required,
+            percent: 100,
+            completed: true,
+            recovered: true,
+            recoveryEligible: false,
+            error: ""
+          }
+        };
+      });
+    },
+    [course.id]
+  );
 
   const combinedElapsed = videoProgress.accident.watched + videoProgress.lecture.watched;
   const combinedReq = videoProgress.accident.required + videoProgress.lecture.required;
@@ -513,6 +527,12 @@ export function CourseView({ course, detail, completionRecord, yearMonth, onBack
                       ))}
                     </ul>
                   </div>
+                  <VideoRecoveryPanel
+                    video={dualVideo.accident}
+                    slotLabel={course.id <= 12 ? "사고영상 1" : "교육영상 1"}
+                    progressState={videoProgress.accident}
+                    onRecover={reason => handleVideoRecover("accident", dualVideo.accident, reason)}
+                  />
                 </div>
               </div>
 
@@ -577,6 +597,12 @@ export function CourseView({ course, detail, completionRecord, yearMonth, onBack
                       ))}
                     </ul>
                   </div>
+                  <VideoRecoveryPanel
+                    video={dualVideo.lecture}
+                    slotLabel="교육영상 2"
+                    progressState={videoProgress.lecture}
+                    onRecover={reason => handleVideoRecover("lecture", dualVideo.lecture, reason)}
+                  />
                 </div>
               </div>
             </div>

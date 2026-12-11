@@ -101,11 +101,52 @@ export function saveDailyWorkerSession(dateCode, sessionData) {
   });
 }
 
+export function isVideoSlotCompleted(scopeId, kind, videoObj, fallbackSec) {
+  if (!videoObj) return false;
+  const acceptedIds = [
+    videoObj.youtubeId,
+    ...(Array.isArray(videoObj.fallbackYoutubeIds) ? videoObj.fallbackYoutubeIds : []),
+    videoObj.fallbackYoutubeId
+  ].filter(Boolean);
+
+  try {
+    const recoveryKey = `hazmat_video_recovery_v1_${scopeId}_${kind}_${videoObj.youtubeId}`;
+    const recovery = JSON.parse(localStorage.getItem(recoveryKey) || "null");
+    if (recovery?.completed === true) return true;
+
+    const key = `hazmat_video_progress_v2_${scopeId}_${kind}_${videoObj.youtubeId}`;
+    const saved = JSON.parse(localStorage.getItem(key) || "null");
+    if (saved && saved.version === 2 && acceptedIds.includes(saved.videoId)) {
+      const dur = Math.max(1, Math.floor(saved.duration || fallbackSec));
+      const req = Math.max(1, Math.ceil(dur * 0.9));
+      const watchedCount = Array.isArray(saved.watchedSeconds)
+        ? saved.watchedSeconds.filter(s => s >= 0 && s < dur).length
+        : 0;
+      return watchedCount >= req;
+    }
+  } catch {
+    // ignore
+  }
+  return false;
+}
+
+export function saveVideoRecoveryRecord(scopeId, kind, videoObj, reason) {
+  if (!videoObj) return;
+  safeWriteJson(`hazmat_video_recovery_v1_${scopeId}_${kind}_${videoObj.youtubeId}`, {
+    completed: true,
+    reason,
+    youtubeId: videoObj.youtubeId,
+    recoveredAt: Date.now()
+  });
+}
+
 export function clearDailyWorkerSession(dateCode) {
   try {
     localStorage.removeItem(getDailyWorkerSessionKey(dateCode));
     localStorage.removeItem(`hazmat_video_progress_v2_DW_accident_1vUInfHGm88`);
     localStorage.removeItem(`hazmat_video_progress_v2_DW_lecture_DHxx_cuzVq8`);
+    localStorage.removeItem(`hazmat_video_recovery_v1_DW_accident_1vUInfHGm88`);
+    localStorage.removeItem(`hazmat_video_recovery_v1_DW_lecture_DHxx_cuzVq8`);
   } catch {
     // ignore
   }

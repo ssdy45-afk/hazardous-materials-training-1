@@ -96,6 +96,10 @@
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
+      ],
+      "fallbackYoutubeIds": [
+        "PUxRowwrWnQ",
+        "r2KpiLflwIc"
       ]
     },
     "lecture": {
@@ -110,6 +114,10 @@
         "표준작업절차(SOP) 준수 및 공정 위험요인 사전 제거",
         "개인보호구(PPE) 착용 및 정전기 접지 설비 점검",
         "비상 상황 시 자체소방대 가동 및 현장 출입자 전원 신속 롤콜"
+      ],
+      "fallbackYoutubeIds": [
+        "4ivvnKpVnlA",
+        "pbjGXrUb7ak"
       ]
     }
   },

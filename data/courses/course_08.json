@@ -95,6 +95,10 @@
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
+      ],
+      "fallbackYoutubeIds": [
+        "PUxRowwrWnQ",
+        "r2KpiLflwIc"
       ]
     },
     "lecture": {
@@ -109,6 +113,10 @@
         "지정수량 배수별 보유공지 법정 너비(0.5m~3m 이상) 확보",
         "용기 적재 높이(기계식 6m, 일반 3~4m) 제한 준수",
         "출입구 0.15m 유출방지 턱 및 집유조 침전물 제거"
+      ],
+      "fallbackYoutubeIds": [
+        "pbjGXrUb7ak",
+        "rGQdSj1wVxw"
       ]
     }
   },

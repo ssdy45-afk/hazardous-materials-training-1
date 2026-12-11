@@ -30,6 +30,9 @@ if (fs.existsSync(tplHtmlPath)) {
   fs.renameSync(tplHtmlPath, path.join(distDir, "index.html"));
 }
 copyDirSync(path.join(root, "data", "courses"), path.join(distDir, "course_data"));
+if (fs.existsSync(path.join(root, "audio_web"))) {
+  copyDirSync(path.join(root, "audio_web"), path.join(distDir, "audio_web"));
+}
 
 // Sync public build to repository root for GitHub Pages compatibility
 fs.copyFileSync(path.join(distDir, "index.html"), path.join(root, "index.html"));

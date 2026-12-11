@@ -3,6 +3,7 @@ import ReactDOM from "react-dom";
 import { IS_LOCAL_FILE } from "../config/buildMode.js";
 import { Icon } from "./Icon.jsx";
 import { TrackedYouTubePlayer, SequentialVideoPlaceholder } from "./TrackedYouTubePlayer.jsx";
+import { VideoRecoveryPanel } from "./VideoRecoveryPanel.jsx";
 import { CertificateModal } from "./CertificateModal.jsx";
 import { createDailyWorkerQuiz } from "../utils/quiz.js";
 import {
@@ -13,8 +14,10 @@ import {
 } from "../utils/schedule.js";
 import {
   clearDailyWorkerSession,
+  isVideoSlotCompleted,
   loadDailyWorkerSession,
-  saveDailyWorkerSession
+  saveDailyWorkerSession,
+  saveVideoRecoveryRecord
 } from "../utils/storage.js";
 
 const DW_STEP_TITLES = [
@@ -63,27 +66,9 @@ export function DailyWorkerView({ data, onBack }) {
     [videos.lecture]
   );
 
-  const readSavedVideoDone = useCallback((kind, videoObj, fallbackSec) => {
-    try {
-      const key = `hazmat_video_progress_v2_DW_${kind}_${videoObj.youtubeId}`;
-      const saved = JSON.parse(localStorage.getItem(key) || "null");
-      if (saved && saved.version === 2 && saved.videoId === videoObj.youtubeId) {
-        const dur = Math.max(1, Math.floor(saved.duration || fallbackSec));
-        const req = Math.max(1, Math.ceil(dur * 0.9));
-        const watchedCount = Array.isArray(saved.watchedSeconds)
-          ? saved.watchedSeconds.filter(s => s >= 0 && s < dur).length
-          : 0;
-        return watchedCount >= req;
-      }
-    } catch {
-      // ignore
-    }
-    return false;
-  }, []);
-
   const [videoProgress, setVideoProgress] = useState(() => {
-    const accDone = readSavedVideoDone("accident", videos.accident, accSec);
-    const lecDone = readSavedVideoDone("lecture", videos.lecture, lecSec);
+    const accDone = isVideoSlotCompleted("DW", "accident", videos.accident, accSec);
+    const lecDone = isVideoSlotCompleted("DW", "lecture", videos.lecture, lecSec);
     const accReq = Math.ceil(accSec * 0.9);
     const lecReq = Math.ceil(lecSec * 0.9);
     return {
@@ -93,7 +78,8 @@ export function DailyWorkerView({ data, onBack }) {
         duration: accSec,
         percent: accDone ? 100 : 0,
         completed: accDone,
-        error: ""
+        error: "",
+        recoveryEligible: false
       },
       lecture: {
         watched: lecDone ? lecReq : 0,
@@ -101,13 +87,36 @@ export function DailyWorkerView({ data, onBack }) {
         duration: lecSec,
         percent: lecDone ? 100 : 0,
         completed: lecDone,
-        error: ""
+        error: "",
+        recoveryEligible: false
       }
     };
   });
 
   const updateVideoProgress = useCallback((kind, next) => {
-    setVideoProgress(prev => ({ ...prev, [kind]: next }));
+    setVideoProgress(prev => ({
+      ...prev,
+      [kind]: prev[kind]?.completed ? prev[kind] : next
+    }));
+  }, []);
+
+  const handleVideoRecover = useCallback((kind, videoObj, reason) => {
+    saveVideoRecoveryRecord("DW", kind, videoObj, reason);
+    setVideoProgress(prev => {
+      const cur = prev[kind] || { required: 1, duration: 60 };
+      return {
+        ...prev,
+        [kind]: {
+          ...cur,
+          watched: cur.required,
+          percent: 100,
+          completed: true,
+          recovered: true,
+          recoveryEligible: false,
+          error: ""
+        }
+      };
+    });
   }, []);
 
   const done = Boolean(completionInfo);
@@ -385,6 +394,12 @@ export function DailyWorkerView({ data, onBack }) {
                       ))}
                     </ul>
                   </div>
+                  <VideoRecoveryPanel
+                    video={videos.accident}
+                    slotLabel="안전영상 1"
+                    progressState={videoProgress.accident}
+                    onRecover={reason => handleVideoRecover("accident", videos.accident, reason)}
+                  />
                 </div>
               </div>
 
@@ -447,6 +462,12 @@ export function DailyWorkerView({ data, onBack }) {
                       ))}
                     </ul>
                   </div>
+                  <VideoRecoveryPanel
+                    video={videos.lecture}
+                    slotLabel="안전영상 2"
+                    progressState={videoProgress.lecture}
+                    onRecover={reason => handleVideoRecover("lecture", videos.lecture, reason)}
+                  />
                 </div>
               </div>
             </div>
