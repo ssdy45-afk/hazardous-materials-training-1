@@ -5075,8 +5075,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "2": {
@@ -5093,8 +5094,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "3": {
@@ -5111,80 +5113,85 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "4": {
-      "title": "[교육 4] 한화케미칼 공장 폭발 및 화염 현장",
-      "youtubeId": "f3td0WvtCJA",
-      "url": "https://www.youtube.com/watch?v=f3td0WvtCJA",
-      "source": "연합뉴스TV 보도",
-      "duration": "54초",
-      "durationSec": 54,
-      "summary": "[교육 4] 한화케미칼 공장 폭발 및 화염 현장 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 4] 제3류 금수성 위험물 시설점검 및 수분 차단 관리",
+      "youtubeId": "ZTfGLs3zy60",
+      "url": "https://www.youtube.com/watch?v=ZTfGLs3zy60",
+      "source": "한국소방안전원",
+      "duration": "6분 20초",
+      "durationSec": 380,
+      "summary": "[교육 4] 제3류 금수성 위험물 시설점검 및 수분 차단 관리 - 금수성 물질의 수분 접촉 위험과 예방 점검 수칙을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "5": {
-      "title": "[교육 5] 고양 저유소 휘발유 탱크 유증기 폭발 화재",
-      "youtubeId": "P161JUk-ayY",
-      "url": "https://www.youtube.com/watch?v=P161JUk-ayY",
-      "source": "연합뉴스TV 보도",
-      "duration": "1분 21초",
-      "durationSec": 81,
-      "summary": "[교육 5] 고양 저유소 휘발유 탱크 유증기 폭발 화재 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 5] 제4류 인화성액체 유증기 발생 및 점화 실험",
+      "youtubeId": "alx5yp4ffag",
+      "url": "https://www.youtube.com/watch?v=alx5yp4ffag",
+      "source": "한국소방안전원",
+      "duration": "6분 10초",
+      "durationSec": 370,
+      "summary": "[교육 5] 제4류 인화성액체 유증기 발생 및 점화 실험 - 유증기 체류·정전기 점화 위험성과 환기·접지 대책을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "6": {
-      "title": "[교육 6] 화학공장 가열 분해 연쇄 폭발 화재",
-      "youtubeId": "wPdSx7vzt-M",
-      "url": "https://www.youtube.com/watch?v=wPdSx7vzt-M",
-      "source": "YTN 뉴스 보도",
-      "duration": "1분 36초",
-      "durationSec": 96,
-      "summary": "[교육 6] 화학공장 가열 분해 연쇄 폭발 화재 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 6] 제5류 자기반응성물질 충격·분해 폭발 위험성",
+      "youtubeId": "gV3-INfjdH4",
+      "url": "https://www.youtube.com/watch?v=gV3-INfjdH4",
+      "source": "한국소방안전원",
+      "duration": "4분 1초",
+      "durationSec": 241,
+      "summary": "[교육 6] 제5류 자기반응성물질 충격·분해 폭발 위험성 - 가열·충격·마찰에 의한 급격한 분해 폭발 예방 기준을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "7": {
-      "title": "[교육 7] 산화성 화학물질 대형 폭발 및 누출 사고",
-      "youtubeId": "eh4DDJxk724",
-      "url": "https://www.youtube.com/watch?v=eh4DDJxk724",
-      "source": "YTN 뉴스 보도",
-      "duration": "40초",
-      "durationSec": 40,
-      "summary": "[교육 7] 산화성 화학물질 대형 폭발 및 누출 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 7] 제6류 산화성액체와 가연물 혼촉 화재 위험",
+      "youtubeId": "_JZ9yLeK8gs",
+      "url": "https://www.youtube.com/watch?v=_JZ9yLeK8gs",
+      "source": "한국소방안전원",
+      "duration": "6분 48초",
+      "durationSec": 408,
+      "summary": "[교육 7] 제6류 산화성액체와 가연물 혼촉 화재 위험 - 강산화제와 가연물 혼재 금지 및 격리 보관 원칙을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "8": {
@@ -5201,44 +5208,47 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "9": {
-      "title": "[교육 9] 여수 산단 화학물질 취급 공정 폭발 사고",
-      "youtubeId": "pL6k6FB_bkw",
-      "url": "https://www.youtube.com/watch?v=pL6k6FB_bkw",
-      "source": "KBS NEWS 보도",
-      "duration": "1분 34초",
-      "durationSec": 94,
-      "summary": "[교육 9] 여수 산단 화학물질 취급 공정 폭발 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 9] 산업안전 실제 사고사례: 화학공장 폭발 사고",
+      "youtubeId": "BAPlteLyTZw",
+      "url": "https://www.youtube.com/watch?v=BAPlteLyTZw",
+      "source": "안전보건공단 VR",
+      "duration": "4분 59초",
+      "durationSec": 299,
+      "summary": "[교육 9] 산업안전 실제 사고사례: 화학공장 폭발 사고 - 화학설비 취급 공정 내 누출·폭발 원인과 재발 방지 대책을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "10": {
-      "title": "[교육 10] 대산공장 유독성 유증기 대량 유출 사고",
-      "youtubeId": "97JSjiYYwPg",
-      "url": "https://www.youtube.com/watch?v=97JSjiYYwPg",
-      "source": "KBS News 보도",
-      "duration": "1분 53초",
-      "durationSec": 113,
-      "summary": "[교육 10] 대산공장 유독성 유증기 대량 유출 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 10] 화학물질 제조공정 폭발 화재사고 사례 분석",
+      "youtubeId": "4E5mlQJ-_bE",
+      "url": "https://www.youtube.com/watch?v=4E5mlQJ-_bE",
+      "source": "화학물질안전원",
+      "duration": "11분 4초",
+      "durationSec": 664,
+      "summary": "[교육 10] 화학물질 제조공정 폭발 화재사고 사례 분석 - 대량 유출·이상반응 사고 원인과 현장 방재 대책을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "11": {
@@ -5255,8 +5265,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "12": {
@@ -5273,8 +5284,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "13": {
@@ -5291,8 +5303,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao",
+        "mYPrlPnQMLA"
       ]
     },
     "14": {
@@ -5309,8 +5322,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "HKrp_QrdYao",
+        "mYPrlPnQMLA"
       ]
     },
     "15": {
@@ -5327,16 +5341,18 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "16": {
       "title": "[교육 16] 화학물질 보관·저장 및 취급시설 유지관리 기준",
       "youtubeId": "r2KpiLflwIc",
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "VDMf0tqkEzs"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ],
       "url": "https://www.youtube.com/watch?v=r2KpiLflwIc",
       "source": "한국화학물질관리협회 공식교육",
@@ -5363,8 +5379,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "18": {
@@ -5381,8 +5398,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "19": {
@@ -5399,8 +5417,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "20": {
@@ -5417,8 +5436,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "21": {
@@ -5435,8 +5455,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "22": {
@@ -5453,8 +5474,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "23": {
@@ -5471,8 +5493,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "24": {
@@ -5489,8 +5512,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "25": {
@@ -5507,8 +5531,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "r2KpiLflwIc",
-        "_RqycUDrekQ"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "26": {
@@ -5525,8 +5550,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "27": {
@@ -5543,8 +5569,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "28": {
@@ -5561,8 +5588,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "29": {
@@ -5579,26 +5607,28 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "30": {
-      "title": "[교육 30] 화학물질 누출 사고 현장 및 초동 방재 조치",
-      "youtubeId": "1vUInfHGm88",
-      "url": "https://www.youtube.com/watch?v=1vUInfHGm88",
-      "source": "KBS뉴스 보도",
-      "duration": "1분 58초",
-      "durationSec": 118,
-      "summary": "[교육 30] 화학물질 누출 사고 현장 및 초동 방재 조치 - 위험물 안전관리 실무 및 현장 예방 지침을 학습합니다.",
+      "title": "[교육 30] 유해화학물질(TMAH) 누출 사고 현장 및 초동 대응",
+      "youtubeId": "0fOGeYk5CFY",
+      "url": "https://www.youtube.com/watch?v=0fOGeYk5CFY",
+      "source": "국립소방연구원",
+      "duration": "2분 8초",
+      "durationSec": 128,
+      "summary": "[교육 30] 유해화학물질(TMAH) 누출 사고 현장 및 초동 대응 - 누출 발견 시 초기 전파·풍상측 대피·보호구 착용 수칙을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "31": {
@@ -5615,8 +5645,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "32": {
@@ -5633,8 +5664,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "33": {
@@ -5651,8 +5683,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "34": {
@@ -5669,8 +5702,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "35": {
@@ -5687,8 +5721,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "36": {
@@ -5705,8 +5740,9 @@
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "mYPrlPnQMLA"
       ]
     }
   },
@@ -27926,8 +27962,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -27945,7 +27982,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -27964,8 +28002,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -27983,7 +28022,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28002,8 +28042,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28021,27 +28062,29 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
     "4": {
       "accident": {
-        "title": "[교육 4] 한화케미칼 공장 폭발 및 화염 현장",
-        "youtubeId": "f3td0WvtCJA",
-        "url": "https://www.youtube.com/watch?v=f3td0WvtCJA",
-        "source": "연합뉴스TV 보도",
-        "duration": "54초",
-        "durationSec": 54,
-        "summary": "[교육 4] 한화케미칼 공장 폭발 및 화염 현장 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+        "title": "[교육 4] 제3류 금수성 위험물 시설점검 및 수분 차단 관리",
+        "youtubeId": "ZTfGLs3zy60",
+        "url": "https://www.youtube.com/watch?v=ZTfGLs3zy60",
+        "source": "한국소방안전원",
+        "duration": "6분 20초",
+        "durationSec": 380,
+        "summary": "[교육 4] 제3류 금수성 위험물 시설점검 및 수분 차단 관리 - 금수성 물질의 수분 접촉 위험과 예방 점검 수칙을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28059,27 +28102,29 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
     "5": {
       "accident": {
-        "title": "[교육 5] 고양 저유소 휘발유 탱크 유증기 폭발 화재",
-        "youtubeId": "P161JUk-ayY",
-        "url": "https://www.youtube.com/watch?v=P161JUk-ayY",
-        "source": "연합뉴스TV 보도",
-        "duration": "1분 21초",
-        "durationSec": 81,
-        "summary": "[교육 5] 고양 저유소 휘발유 탱크 유증기 폭발 화재 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+        "title": "[교육 5] 제4류 인화성액체 유증기 발생 및 점화 실험",
+        "youtubeId": "alx5yp4ffag",
+        "url": "https://www.youtube.com/watch?v=alx5yp4ffag",
+        "source": "한국소방안전원",
+        "duration": "6분 10초",
+        "durationSec": 370,
+        "summary": "[교육 5] 제4류 인화성액체 유증기 발생 및 점화 실험 - 유증기 체류·정전기 점화 위험성과 환기·접지 대책을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28097,27 +28142,29 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
     "6": {
       "accident": {
-        "title": "[교육 6] 화학공장 가열 분해 연쇄 폭발 화재",
-        "youtubeId": "wPdSx7vzt-M",
-        "url": "https://www.youtube.com/watch?v=wPdSx7vzt-M",
-        "source": "YTN 뉴스 보도",
-        "duration": "1분 36초",
-        "durationSec": 96,
-        "summary": "[교육 6] 화학공장 가열 분해 연쇄 폭발 화재 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+        "title": "[교육 6] 제5류 자기반응성물질 충격·분해 폭발 위험성",
+        "youtubeId": "gV3-INfjdH4",
+        "url": "https://www.youtube.com/watch?v=gV3-INfjdH4",
+        "source": "한국소방안전원",
+        "duration": "4분 1초",
+        "durationSec": 241,
+        "summary": "[교육 6] 제5류 자기반응성물질 충격·분해 폭발 위험성 - 가열·충격·마찰에 의한 급격한 분해 폭발 예방 기준을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28135,27 +28182,29 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
     "7": {
       "accident": {
-        "title": "[교육 7] 산화성 화학물질 대형 폭발 및 누출 사고",
-        "youtubeId": "eh4DDJxk724",
-        "url": "https://www.youtube.com/watch?v=eh4DDJxk724",
-        "source": "YTN 뉴스 보도",
-        "duration": "40초",
-        "durationSec": 40,
-        "summary": "[교육 7] 산화성 화학물질 대형 폭발 및 누출 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+        "title": "[교육 7] 제6류 산화성액체와 가연물 혼촉 화재 위험",
+        "youtubeId": "_JZ9yLeK8gs",
+        "url": "https://www.youtube.com/watch?v=_JZ9yLeK8gs",
+        "source": "한국소방안전원",
+        "duration": "6분 48초",
+        "durationSec": 408,
+        "summary": "[교육 7] 제6류 산화성액체와 가연물 혼촉 화재 위험 - 강산화제와 가연물 혼재 금지 및 격리 보관 원칙을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28173,7 +28222,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28192,8 +28242,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28210,38 +28261,40 @@
           "출입구 0.15m 유출방지 턱 및 집유조 침전물 제거"
         ],
         "fallbackYoutubeIds": [
-          "pbjGXrUb7ak",
-          "rGQdSj1wVxw"
+          "alx5yp4ffag",
+          "gV3-INfjdH4",
+          "DHxx_cuzVq8"
         ]
       }
     },
     "9": {
       "accident": {
-        "title": "[교육 9] 여수 산단 화학물질 취급 공정 폭발 사고",
-        "youtubeId": "pL6k6FB_bkw",
-        "url": "https://www.youtube.com/watch?v=pL6k6FB_bkw",
-        "source": "KBS NEWS 보도",
-        "duration": "1분 34초",
-        "durationSec": 94,
-        "summary": "[교육 9] 여수 산단 화학물질 취급 공정 폭발 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+        "title": "[교육 9] 산업안전 실제 사고사례: 화학공장 폭발 사고",
+        "youtubeId": "BAPlteLyTZw",
+        "url": "https://www.youtube.com/watch?v=BAPlteLyTZw",
+        "source": "안전보건공단 VR",
+        "duration": "4분 59초",
+        "durationSec": 299,
+        "summary": "[교육 9] 산업안전 실제 사고사례: 화학공장 폭발 사고 - 화학설비 취급 공정 내 누출·폭발 원인과 재발 방지 대책을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
-        "title": "[교육 9] 위험물 취급소 안전 작업 수칙 및 화기작업 실무",
-        "youtubeId": "Y4t-4V2uo9o",
-        "url": "https://www.youtube.com/watch?v=Y4t-4V2uo9o",
-        "source": "소방청TV",
-        "duration": "1분 29초",
-        "durationSec": 89,
-        "summary": "[교육 9] 위험물 취급소 안전 작업 수칙 및 화기작업 실무 - 실무 작업자가 반드시 알아야 할 법령 및 표준작업지침(SOP)을 학습합니다.",
+        "title": "[교육 9] 위험물 취급소 안전 작업 수칙 및 공정안전 실무",
+        "youtubeId": "pbjGXrUb7ak",
+        "url": "https://www.youtube.com/watch?v=pbjGXrUb7ak",
+        "source": "한국소방안전원",
+        "duration": "9분 49초",
+        "durationSec": 589,
+        "summary": "[교육 9] 위험물 취급소 안전 작업 수칙 및 공정안전 실무 - 위험물 취급 기준 및 작업 전 안전점검 절차를 학습합니다.",
         "learningPoints": [
           "표준작업절차(SOP) 준수 및 공정 위험요인 사전 제거",
           "개인보호구(PPE) 착용 및 정전기 접지 설비 점검",
@@ -28249,27 +28302,29 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
     "10": {
       "accident": {
-        "title": "[교육 10] 대산공장 유독성 유증기 대량 유출 사고",
-        "youtubeId": "97JSjiYYwPg",
-        "url": "https://www.youtube.com/watch?v=97JSjiYYwPg",
-        "source": "KBS News 보도",
-        "duration": "1분 53초",
-        "durationSec": 113,
-        "summary": "[교육 10] 대산공장 유독성 유증기 대량 유출 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+        "title": "[교육 10] 화학물질 제조공정 폭발 화재사고 사례 분석",
+        "youtubeId": "4E5mlQJ-_bE",
+        "url": "https://www.youtube.com/watch?v=4E5mlQJ-_bE",
+        "source": "화학물질안전원",
+        "duration": "11분 4초",
+        "durationSec": 664,
+        "summary": "[교육 10] 화학물질 제조공정 폭발 화재사고 사례 분석 - 대량 유출·이상반응 사고 원인과 현장 방재 대책을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28287,7 +28342,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28306,8 +28362,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28325,7 +28382,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28344,8 +28402,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28363,7 +28422,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28382,8 +28442,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao",
+          "mYPrlPnQMLA"
         ]
       },
       "lecture": {
@@ -28401,7 +28462,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "rGQdSj1wVxw"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28420,8 +28482,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "HKrp_QrdYao",
+          "mYPrlPnQMLA"
         ]
       },
       "lecture": {
@@ -28439,7 +28502,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28458,8 +28522,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28477,7 +28542,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28486,8 +28552,9 @@
         "title": "[교육 16] 화학물질 보관·저장 및 취급시설 유지관리 기준",
         "youtubeId": "r2KpiLflwIc",
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "VDMf0tqkEzs"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ],
         "url": "https://www.youtube.com/watch?v=r2KpiLflwIc",
         "source": "한국화학물질관리협회 공식교육",
@@ -28504,8 +28571,9 @@
         "title": "[교육 16] 위험물 저장 기준 및 옥내저장소 적치·통로 관리",
         "youtubeId": "4ivvnKpVnlA",
         "fallbackYoutubeIds": [
-          "pbjGXrUb7ak",
-          "rGQdSj1wVxw"
+          "alx5yp4ffag",
+          "gV3-INfjdH4",
+          "DHxx_cuzVq8"
         ],
         "url": "https://www.youtube.com/watch?v=4ivvnKpVnlA",
         "source": "한국소방안전원 공식 강의",
@@ -28534,8 +28602,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28553,7 +28622,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28572,8 +28642,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28591,7 +28662,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28610,8 +28682,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28629,7 +28702,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28648,8 +28722,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28667,7 +28742,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28686,8 +28762,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28705,7 +28782,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28724,8 +28802,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28743,7 +28822,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28762,8 +28842,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28781,7 +28862,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28800,8 +28882,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28819,7 +28902,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28838,8 +28922,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "r2KpiLflwIc",
-          "_RqycUDrekQ"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28857,7 +28942,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28876,8 +28962,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28895,7 +28982,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28914,8 +29002,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28933,7 +29022,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "DHxx_cuzVq8"
         ]
       }
     },
@@ -28952,8 +29042,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -28971,7 +29062,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -28990,8 +29082,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29009,27 +29102,29 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
     "30": {
       "accident": {
-        "title": "[교육 30] 화학물질 누출 사고 현장 및 초동 방재 조치",
-        "youtubeId": "1vUInfHGm88",
-        "url": "https://www.youtube.com/watch?v=1vUInfHGm88",
-        "source": "KBS뉴스 보도",
-        "duration": "1분 58초",
-        "durationSec": 118,
-        "summary": "[교육 30] 화학물질 누출 사고 현장 및 초동 방재 조치 - 위험물 안전관리 실무 및 현장 예방 지침을 학습합니다.",
+        "title": "[교육 30] 유해화학물질(TMAH) 누출 사고 현장 및 초동 대응",
+        "youtubeId": "0fOGeYk5CFY",
+        "url": "https://www.youtube.com/watch?v=0fOGeYk5CFY",
+        "source": "국립소방연구원",
+        "duration": "2분 8초",
+        "durationSec": 128,
+        "summary": "[교육 30] 유해화학물질(TMAH) 누출 사고 현장 및 초동 대응 - 누출 발견 시 초기 전파·풍상측 대피·보호구 착용 수칙을 학습합니다.",
         "learningPoints": [
           "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
           "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29047,7 +29142,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -29066,8 +29162,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29085,7 +29182,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -29104,8 +29202,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29123,7 +29222,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -29142,8 +29242,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29161,7 +29262,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -29180,8 +29282,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29199,7 +29302,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -29218,8 +29322,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "HKrp_QrdYao"
         ]
       },
       "lecture": {
@@ -29237,7 +29342,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     },
@@ -29256,8 +29362,9 @@
           "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
         ],
         "fallbackYoutubeIds": [
-          "PUxRowwrWnQ",
-          "r2KpiLflwIc"
+          "_RqycUDrekQ",
+          "VDMf0tqkEzs",
+          "mYPrlPnQMLA"
         ]
       },
       "lecture": {
@@ -29275,7 +29382,8 @@
         ],
         "fallbackYoutubeIds": [
           "4ivvnKpVnlA",
-          "pbjGXrUb7ak"
+          "alx5yp4ffag",
+          "gV3-INfjdH4"
         ]
       }
     }

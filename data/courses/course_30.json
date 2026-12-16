@@ -88,21 +88,22 @@
   ],
   "dualVideo": {
     "accident": {
-      "title": "[교육 30] 화학물질 누출 사고 현장 및 초동 방재 조치",
-      "youtubeId": "1vUInfHGm88",
-      "url": "https://www.youtube.com/watch?v=1vUInfHGm88",
-      "source": "KBS뉴스 보도",
-      "duration": "1분 58초",
-      "durationSec": 118,
-      "summary": "[교육 30] 화학물질 누출 사고 현장 및 초동 방재 조치 - 위험물 안전관리 실무 및 현장 예방 지침을 학습합니다.",
+      "title": "[교육 30] 유해화학물질(TMAH) 누출 사고 현장 및 초동 대응",
+      "youtubeId": "0fOGeYk5CFY",
+      "url": "https://www.youtube.com/watch?v=0fOGeYk5CFY",
+      "source": "국립소방연구원",
+      "duration": "2분 8초",
+      "durationSec": 128,
+      "summary": "[교육 30] 유해화학물질(TMAH) 누출 사고 현장 및 초동 대응 - 누출 발견 시 초기 전파·풍상측 대피·보호구 착용 수칙을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "lecture": {
@@ -120,7 +121,8 @@
       ],
       "fallbackYoutubeIds": [
         "4ivvnKpVnlA",
-        "pbjGXrUb7ak"
+        "alx5yp4ffag",
+        "gV3-INfjdH4"
       ]
     }
   },

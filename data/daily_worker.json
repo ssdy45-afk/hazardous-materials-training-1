@@ -101,12 +101,12 @@
   ],
   "videos": {
     "accident": {
-      "youtubeId": "1vUInfHGm88",
-      "fallbackYoutubeId": "mYPrlPnQMLA",
+      "youtubeId": "0fOGeYk5CFY",
+      "fallbackYoutubeId": "_RqycUDrekQ",
       "title": "[일일안전 1/2] 화학물질 누출 사고 사례 및 발견자 초동 행동수칙",
-      "duration": "1분 58초",
-      "durationSec": 118,
-      "url": "https://www.youtube.com/watch?v=1vUInfHGm88",
+      "duration": "2분 8초",
+      "durationSec": 128,
+      "url": "https://www.youtube.com/watch?v=0fOGeYk5CFY",
       "summary": "작업장 내 화학물질 용기 파손·누출 발생 시 임의 접근의 위험성과 즉시 전파·격리·대피 절차를 확인한다.",
       "learningPoints": [
         "누출 물질의 성상을 모른 채 맨손이나 일반 걸레로 접근하면 중독·화상·화재로 이어진다.",
@@ -114,13 +114,14 @@
         "유증기 흡입을 피하기 위해 낮은 자세가 아닌 호흡기 보호 및 풍상측(바람 등지기) 이동 원칙을 지킨다."
       ],
       "fallbackYoutubeIds": [
-        "mYPrlPnQMLA",
-        "PUxRowwrWnQ"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "lecture": {
       "youtubeId": "DHxx_cuzVq8",
-      "fallbackYoutubeId": "gV3-INfjdH4",
+      "fallbackYoutubeId": "4ivvnKpVnlA",
       "title": "[일일안전 2/2] 화재·비상경보 발령 시 대피동선 및 인원점검(롤콜) 요령",
       "duration": "3분 49초",
       "durationSec": 229,
@@ -132,8 +133,9 @@
         "외부 비상집결지에 도착해 본인 생존 여부를 확인받고 승인 전 절대 재진입하지 않는다."
       ],
       "fallbackYoutubeIds": [
-        "gV3-INfjdH4",
-        "4ivvnKpVnlA"
+        "4ivvnKpVnlA",
+        "alx5yp4ffag",
+        "gV3-INfjdH4"
       ]
     }
   },

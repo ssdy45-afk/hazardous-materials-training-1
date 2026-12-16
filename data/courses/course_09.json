@@ -84,31 +84,32 @@
   ],
   "dualVideo": {
     "accident": {
-      "title": "[교육 9] 여수 산단 화학물질 취급 공정 폭발 사고",
-      "youtubeId": "pL6k6FB_bkw",
-      "url": "https://www.youtube.com/watch?v=pL6k6FB_bkw",
-      "source": "KBS NEWS 보도",
-      "duration": "1분 34초",
-      "durationSec": 94,
-      "summary": "[교육 9] 여수 산단 화학물질 취급 공정 폭발 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 9] 산업안전 실제 사고사례: 화학공장 폭발 사고",
+      "youtubeId": "BAPlteLyTZw",
+      "url": "https://www.youtube.com/watch?v=BAPlteLyTZw",
+      "source": "안전보건공단 VR",
+      "duration": "4분 59초",
+      "durationSec": 299,
+      "summary": "[교육 9] 산업안전 실제 사고사례: 화학공장 폭발 사고 - 화학설비 취급 공정 내 누출·폭발 원인과 재발 방지 대책을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "lecture": {
-      "title": "[교육 9] 위험물 취급소 안전 작업 수칙 및 화기작업 실무",
-      "youtubeId": "Y4t-4V2uo9o",
-      "url": "https://www.youtube.com/watch?v=Y4t-4V2uo9o",
-      "source": "소방청TV",
-      "duration": "1분 29초",
-      "durationSec": 89,
-      "summary": "[교육 9] 위험물 취급소 안전 작업 수칙 및 화기작업 실무 - 실무 작업자가 반드시 알아야 할 법령 및 표준작업지침(SOP)을 학습합니다.",
+      "title": "[교육 9] 위험물 취급소 안전 작업 수칙 및 공정안전 실무",
+      "youtubeId": "pbjGXrUb7ak",
+      "url": "https://www.youtube.com/watch?v=pbjGXrUb7ak",
+      "source": "한국소방안전원",
+      "duration": "9분 49초",
+      "durationSec": 589,
+      "summary": "[교육 9] 위험물 취급소 안전 작업 수칙 및 공정안전 실무 - 위험물 취급 기준 및 작업 전 안전점검 절차를 학습합니다.",
       "learningPoints": [
         "표준작업절차(SOP) 준수 및 공정 위험요인 사전 제거",
         "개인보호구(PPE) 착용 및 정전기 접지 설비 점검",
@@ -116,7 +117,8 @@
       ],
       "fallbackYoutubeIds": [
         "4ivvnKpVnlA",
-        "pbjGXrUb7ak"
+        "alx5yp4ffag",
+        "gV3-INfjdH4"
       ]
     }
   },

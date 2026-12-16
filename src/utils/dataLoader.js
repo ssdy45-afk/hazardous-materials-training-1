@@ -12,7 +12,7 @@ export function getDailyWorkerProgram() {
   return dailyWorkerData;
 }
 
-const COURSE_DATA_VERSION = "20261216";
+const COURSE_DATA_VERSION = "20261216b";
 
 export async function loadCourseDetail(courseId) {
   const id = Number(courseId);

@@ -143,8 +143,10 @@ export function saveVideoRecoveryRecord(scopeId, kind, videoObj, reason) {
 export function clearDailyWorkerSession(dateCode) {
   try {
     localStorage.removeItem(getDailyWorkerSessionKey(dateCode));
+    localStorage.removeItem(`hazmat_video_progress_v2_DW_accident_0fOGeYk5CFY`);
     localStorage.removeItem(`hazmat_video_progress_v2_DW_accident_1vUInfHGm88`);
     localStorage.removeItem(`hazmat_video_progress_v2_DW_lecture_DHxx_cuzVq8`);
+    localStorage.removeItem(`hazmat_video_recovery_v1_DW_accident_0fOGeYk5CFY`);
     localStorage.removeItem(`hazmat_video_recovery_v1_DW_accident_1vUInfHGm88`);
     localStorage.removeItem(`hazmat_video_recovery_v1_DW_lecture_DHxx_cuzVq8`);
   } catch {

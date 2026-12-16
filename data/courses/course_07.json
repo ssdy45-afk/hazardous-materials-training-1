@@ -84,21 +84,22 @@
   ],
   "dualVideo": {
     "accident": {
-      "title": "[교육 7] 산화성 화학물질 대형 폭발 및 누출 사고",
-      "youtubeId": "eh4DDJxk724",
-      "url": "https://www.youtube.com/watch?v=eh4DDJxk724",
-      "source": "YTN 뉴스 보도",
-      "duration": "40초",
-      "durationSec": 40,
-      "summary": "[교육 7] 산화성 화학물질 대형 폭발 및 누출 사고 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 7] 제6류 산화성액체와 가연물 혼촉 화재 위험",
+      "youtubeId": "_JZ9yLeK8gs",
+      "url": "https://www.youtube.com/watch?v=_JZ9yLeK8gs",
+      "source": "한국소방안전원",
+      "duration": "6분 48초",
+      "durationSec": 408,
+      "summary": "[교육 7] 제6류 산화성액체와 가연물 혼촉 화재 위험 - 강산화제와 가연물 혼재 금지 및 격리 보관 원칙을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "lecture": {
@@ -116,7 +117,8 @@
       ],
       "fallbackYoutubeIds": [
         "4ivvnKpVnlA",
-        "pbjGXrUb7ak"
+        "alx5yp4ffag",
+        "gV3-INfjdH4"
       ]
     }
   },

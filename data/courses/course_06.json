@@ -84,21 +84,22 @@
   ],
   "dualVideo": {
     "accident": {
-      "title": "[교육 6] 화학공장 가열 분해 연쇄 폭발 화재",
-      "youtubeId": "wPdSx7vzt-M",
-      "url": "https://www.youtube.com/watch?v=wPdSx7vzt-M",
-      "source": "YTN 뉴스 보도",
-      "duration": "1분 36초",
-      "durationSec": 96,
-      "summary": "[교육 6] 화학공장 가열 분해 연쇄 폭발 화재 - 위험물 안전관리 법령 및 현장 실무 지침을 학습합니다.",
+      "title": "[교육 6] 제5류 자기반응성물질 충격·분해 폭발 위험성",
+      "youtubeId": "gV3-INfjdH4",
+      "url": "https://www.youtube.com/watch?v=gV3-INfjdH4",
+      "source": "한국소방안전원",
+      "duration": "4분 1초",
+      "durationSec": 241,
+      "summary": "[교육 6] 제5류 자기반응성물질 충격·분해 폭발 위험성 - 가열·충격·마찰에 의한 급격한 분해 폭발 예방 기준을 학습합니다.",
       "learningPoints": [
         "위험물안전관리법 상 저장·취급 및 이송 기준 철저 준수",
         "작업 전 방폭 설비, 환기 및 보호구(PPE) 완비",
         "비정상 징후 및 누출 발생 시 즉각 Stop-Work 발동"
       ],
       "fallbackYoutubeIds": [
-        "PUxRowwrWnQ",
-        "r2KpiLflwIc"
+        "_RqycUDrekQ",
+        "VDMf0tqkEzs",
+        "HKrp_QrdYao"
       ]
     },
     "lecture": {
@@ -116,7 +117,8 @@
       ],
       "fallbackYoutubeIds": [
         "4ivvnKpVnlA",
-        "pbjGXrUb7ak"
+        "alx5yp4ffag",
+        "gV3-INfjdH4"
       ]
     }
   },
