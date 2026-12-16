@@ -12,6 +12,8 @@ export function getDailyWorkerProgram() {
   return dailyWorkerData;
 }
 
+const COURSE_DATA_VERSION = "20261216";
+
 export async function loadCourseDetail(courseId) {
   const id = Number(courseId);
   if (courseCache.has(id)) {
@@ -25,7 +27,7 @@ export async function loadCourseDetail(courseId) {
   }
 
   const padded = String(id).padStart(2, "0");
-  const response = await fetch(`./course_data/course_${padded}.json`);
+  const response = await fetch(`./course_data/course_${padded}.json?v=${COURSE_DATA_VERSION}`);
   if (!response.ok) {
     throw new Error(`교육 ${id} 데이터를 불러오지 못했습니다. (HTTP ${response.status})`);
   }

@@ -107,14 +107,14 @@
       ]
     },
     "lecture": {
-      "title": "[교육 16] 옥내저장소 점검 실습 및 적치·취급·이송 안전관리",
-      "youtubeId": "rGQdSj1wVxw",
+      "title": "[교육 16] 위험물 저장 기준 및 옥내저장소 적치·통로 관리",
+      "youtubeId": "4ivvnKpVnlA",
       "fallbackYoutubeIds": [
-        "4ivvnKpVnlA",
-        "pbjGXrUb7ak"
+        "pbjGXrUb7ak",
+        "rGQdSj1wVxw"
       ],
-      "url": "https://www.youtube.com/watch?v=rGQdSj1wVxw",
-      "source": "한국소방안전원 공식실습",
+      "url": "https://www.youtube.com/watch?v=4ivvnKpVnlA",
+      "source": "한국소방안전원 공식 강의",
       "duration": "6분 13초",
       "durationSec": 373,
       "summary": "한국소방안전원 옥내저장소 점검 실습을 통해 적치 높이·통로 확보, 정전기 접지·이송 통제 및 교대 인계 실무를 익힙니다.",
